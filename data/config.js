@@ -12,10 +12,10 @@ const SITE = {
   // Visitors can change all of this themselves in Settings (bottom of the sidebar).
   theme: {
     defaultMode: "dark",                                            // "dark", "light" or "auto" (follow the device)
-    dark:  { bg: "#101a33", text: "#eaf0ff", accent: "#ffc247" },
-    light: { bg: "#f4f6fb", text: "#141b2d", accent: "#b45309" },
-    headingFont: "Bricolage Grotesque",                             // any Google Font that has weights 400 and 700
-    bodyFont: "Instrument Sans",
+    dark:  { bg: "#0c0b11", text: "#ffffff", accent: "#7b5bf5" },
+    light: { bg: "#f3f1f8", text: "#171420", accent: "#6a4ce0" },
+    headingFont: "Plus Jakarta Sans",                             // any Google Font that has weights 400 and 700
+    bodyFont: "Plus Jakarta Sans",
   },
 
   // The pages in the sidebar, in order. Choose from "projects", "movies", "database", "about". Home is always first.
