@@ -1,6 +1,5 @@
-# The-Community-Archives
-A cool Website where i will host random stuff
-a couple tools apps or other things will be put here which will be mostly garbage but hey who cares
+# Your Name, version 0.4.1-A (approximate rebuild)
 
+This build was rebuilt after the fact from a later version. Features that did not exist yet are switched off in `data/config.js` (the `blocked` list) and some files are left out, so it shows roughly what this version did without being the original code.
 
-Copyright © 2026. All rights reserved. You may view this code for personal use, educational purposes, but you may not copy, modify, or redistribute it as your own.
+Everything you write lives in `data/config.js` and `data/library.js`. Upload all files to your repository, then (if the build has one) run the Update movie metadata Action once.
