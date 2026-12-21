@@ -1,4 +1,11 @@
-The Community Archives 0.7.0-A: Stremio-style look
+The Community Archives 1.7.0-A1: Stremio-style look
+
+Version numbers are written major.minor.patch-build, for example 1.2.3-S.
+  major  changes only when the site undergoes a big change such as a rebuild of large addition
+  minor  a release with new features or a new look
+  patch  a small fix or content change that does not add a feature
+  build  a letter for the build, S=Stable P=Pre-release A=Alpha D=Dev (Dev is a very early version only for by devs Alpha is a early build like the dev one but for the public where as pre release is a working but unstable version)
+
 - New dark purple look: rounded posters, large backdrop art, glass panels, pill buttons and Plus Jakarta Sans.
 - Title pages with clickable genre and cast chips that search the library, plus Trailer, list, watched, like, dislike, favourite and share buttons (saved in the browser only).
 - Clicking an episode opens a list of streams (YouTube plays in the site, Prime Video and others open in a new tab), with WATCHED marks.
