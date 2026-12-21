@@ -19,7 +19,7 @@ const SITE = {
   },
 
   // The pages in the sidebar, in order. Choose from "projects", "movies", "database", "about". Home is always first.
-  sections: ["projects", "movies", "about"],
+  sections: ["projects", "movies", "database", "about"],
   blocked: ["add", "edit", "signin", "search", "saved"],                       // features switched off in this approximate build
 
   // Optional: rename a page. This changes both its sidebar label and its page title.
