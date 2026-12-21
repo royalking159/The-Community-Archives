@@ -1,8 +1,8 @@
-// EDIT THIS FILE to customise the site. No other file needs to change.
+// EDIT THIS FILE to customise your site. No other file needs to change.
 const SITE = {
-  name: "Website Name",
-  tagline: "Websites tagline.",
-  about: "Paragraph about website",
+  name: "Your Name",
+  tagline: "I build small things and watch too many films.",
+  about: "Write a few lines about yourself here.",
 
   // Colours are any CSS colour. Fonts are any name from fonts.google.com.
   theme: {
@@ -50,10 +50,12 @@ const SITE = {
   // filter buttons are made from the statuses you use.
   // poster: a URL, or a file path like "posters/arrival.jpg". Leave "" for a title tile.
   // url: optional. Clicking the poster opens this page in a new tab (e.g. its Letterboxd or IMDb page).
+  // imdb: optional IMDb id. A GitHub Action then fills in
+  //   poster, genres and ratings from TVDB and MDBList. Anything you type yourself here wins over fetched data.
   movies: [
-    { title: "Movie 1", year: 0000, rating: 0, status: "watched", poster: "", url: "https://example.com", note: "" },
-    { title: "Movie 2", year: 0000, rating: 5, status: "watched", poster: "", note: "Note" },
-    { title: "Movie 3", year: 0000, rating: 3, status: "watched", poster: "", note: "" },
+    { title: "Movie 1", year: 0000, rating: 5, status: "watched", poster: "", url: "http://example.com", imdb: "", note: "" },
+    { title: "Movie 2", year: 0000, rating: 5, status: "watched", poster: "", imdb: "", note: "Rewatch every year" },
+    { title: "Movie 3", year: 0000, rating: 4, status: "watched", poster: "", imdb: "", note: "" },
     { title: "Movie 4", year: 0000, status: "watchlist", poster: "", note: "" },
     { title: "Movie 5", year: 0000, status: "watchlist", poster: "", note: "" },
   ],
