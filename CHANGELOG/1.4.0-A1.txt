@@ -1,0 +1,15 @@
+The Community Archives: changelog
+
+Version numbers are written major.minor.patch-build, for example 1.2.3-S.
+  major  changes only when the site undergoes a big change such as a rebuild of large addition
+  minor  a release with new features or a new look
+  patch  a small fix or content change that does not add a feature
+  build  a letter for the build, S=Stable P=Pre-release A=Alpha D=Dev (Dev is a very early version only for by devs Alpha is a early build like the dev one but for the public where as pre release is a working but unstable version)
+
+The Community Archives 1.4.0-A1: Rebuilt as one app
+- A single-page site that runs on GitHub Pages: Home, Projects/Study tools, Movies/Shows and About, with a sidebar to move between them.
+- Settings window: dark, light or automatic, colour themes, accent and background colours, fonts, text and poster size, sidebar position and hiding, reduced motion. Choices are saved in the browser.
+- Projects and Study tools lists with a tag filter.
+- Show and movie pages with a season dropdown, episode lists, and an in-site player for YouTube, Google Drive and video links, with next and previous episode.
+- Everything you write lives in data/config.js (text, links, projects) and data/library.js (your shows and movies).
+- Note: this build was rebuilt after the fact from a later version with some features switched off, so it shows roughly what this version did but is not the original code.
