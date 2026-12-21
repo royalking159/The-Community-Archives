@@ -46,7 +46,7 @@ const builders = {
               ? $("img", { src: m.poster, alt: m.title, loading: "lazy" })
               : $("div", { class: "noposter" }, m.title)
             ].map((pic) => m.url
-              ? $("a", { href: m.url, target: "_blank", rel: "noopener noreferrer", "aria-label": `${m.title}, opens in a new tab` }, pic)
+              ? $("a", { href: m.url, target: /^https?:/.test(m.url) ? "_blank" : "", rel: "noopener noreferrer", "aria-label": m.title }, pic)
               : pic),
             $("figcaption", {},
               $("strong", {}, m.title), ` ${m.year || ""}`,

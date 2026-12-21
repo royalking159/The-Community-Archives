@@ -49,14 +49,13 @@ const SITE = {
   // rating is 1-5. status can be any word (e.g. "watched", "watchlist");
   // filter buttons are made from the statuses you use.
   // poster: a URL, or a file path like "posters/arrival.jpg". Leave "" for a title tile.
-  // url: optional. Clicking the poster opens this page in a new tab (e.g. its Letterboxd or IMDb page).
-  // imdb: optional IMDb id. A GitHub Action then fills in
+  // url: optional. Clicking the poster opens it. A full https:// link opens in a new tab;
+  //   a page on your own site (like show.html?show=helluva-boss) opens in the same tab.
+  // imdb: optional IMDb id (the tt1234567 part of a movie's IMDb address). A GitHub Action then fills in
   //   poster, genres and ratings from TVDB and MDBList. Anything you type yourself here wins over fetched data.
+  // The two tiles below open the show pages built from shows.js.
   movies: [
-    { title: "Movie 1", year: 0000, rating: 5, status: "watched", poster: "", url: "http://example.com", imdb: "", note: "" },
-    { title: "Movie 2", year: 0000, rating: 5, status: "watched", poster: "", imdb: "", note: "Rewatch every year" },
-    { title: "Movie 3", year: 0000, rating: 4, status: "watched", poster: "", imdb: "", note: "" },
-    { title: "Movie 4", year: 0000, status: "watchlist", poster: "", note: "" },
-    { title: "Movie 5", year: 0000, status: "watchlist", poster: "", note: "" },
+    { title: "Helluva Boss", year: 2020, status: "shows", poster: "", url: "show.html?show=helluva-boss", note: "Series" },
+    { title: "Hazbin Hotel", year: 2024, status: "shows", poster: "", url: "show.html?show=hazbin-hotel", note: "Series" },
   ],
 };
