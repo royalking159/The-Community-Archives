@@ -1,2 +1,2 @@
-The Community Archives 0.0.2-A: Automatic metadata and episode folders
+The Community Archives 0.2.0-A1: Automatic metadata and episode folders
 - The first GitHub Action (fetch-metadata.mjs and a workflow) that fetches posters, genres and ratings from TVDB and MDBList into metadata.json.
