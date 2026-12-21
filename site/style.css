@@ -502,8 +502,3 @@ input, textarea, select, .jsonout, [contenteditable] { -webkit-user-select: text
 img, a { -webkit-user-drag: none; user-drag: none; }
 ::selection { background: transparent; }
 input::selection, textarea::selection, .jsonout::selection { color: #fff; background: var(--accent); }
-
-/* Features switched off in this build (see "blocked" in data/config.js) */
-[data-blocked~="search"] .searchbox { display: none; }
-[data-blocked~="saved"] .shelves { display: none; }
-[data-blocked~="add"] a[href^="#/add"], [data-blocked~="add"] a[href^="#/edit"] { display: none; }

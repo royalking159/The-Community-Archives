@@ -1,0 +1,16 @@
+The Community Archives: changelog
+
+Version numbers are written major.minor.patch-build, for example 1.2.3-S.
+  major  changes only when the site undergoes a big change such as a rebuild of large addition
+  minor  a release with new features or a new look
+  patch  a small fix or content change that does not add a feature
+  build  a letter for the build, S=Stable P=Pre-release A=Alpha D=Dev (Dev is a very early version only for by devs Alpha is a early build like the dev one but for the public where as pre release is a working but unstable version)
+
+The Community Archives 1.8.0-A1: The Community Archives
+- The site is now The Community Archives (TCA) and the database is the TCDB.
+- Floating dock sidebar, new page order (Home, Movies/Shows, Projects/Study tools, TCDB, About), and a gradient accent.
+- Home: a search across every page (shows, episodes, projects, study tools, TCDB records, About) with results grouped like the sidebar and ranked best first, plus empty Saved and Watched headings for when accounts exist.
+- TCDB rebuilt as a ledger of records with stats, sortable columns and completion meters; each record has a card with ids, completion and a Suggest an edit button.
+- Projects/Study tools: search, small tag chips and project cards. GitHub and Email moved to the About page.
+- Title pages rebuilt: artwork billboard, Episodes / About / Cast & crew tabs, episode cards and a streams sheet.
+- Sign-in page behind the TCA badge (it cannot sign in yet), unselectable text, and a coverage explanation.

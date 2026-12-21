@@ -1076,11 +1076,10 @@ const P = {
 };
 
 // ---- Sidebar ----
-document.documentElement.dataset.blocked = (SITE.blocked || []).join(" ");
 const NAVICON = { home: "home", projects: "folder", movies: "film", database: "database", about: "info" };
 const initials = ((SITE.short || (SITE.name || "?").split(/\s+/).filter(Boolean).map((w) => w[0]).join("")).slice(0, 4) || "?").toUpperCase();
 const side = $("aside", { class: "sidebar", id: "sidebar" },
-  $("a", { class: "brand", href: (SITE.blocked || []).includes("signin") ? "#/" : "#/signin", title: "Sign in", "aria-label": `Sign in to ${SITE.name}` }, initials),
+  $("a", { class: "brand", href: "#/signin", title: "Sign in", "aria-label": `Sign in to ${SITE.name}` }, initials),
   $("nav", { "aria-label": "Main" },
     [["home", "Home", "#/"], ...SITE.sections.map((x) => [x, labelOf(x), `#/${x}`])]
       .map(([k, t, h]) => $("a", { href: h, "data-s": k, draggable: "false" }, icon(NAVICON[k] || "folder"), $("span", {}, t.replace(/\//g, "/\u200b"))))),
@@ -1119,7 +1118,6 @@ const mark = (k) => links.forEach((a) => (a.dataset.s === k ? a.setAttribute("ar
 function render() {
   const [path, qstr = ""] = location.hash.replace(/^#\/?/, "").split("?");
   const [pg, arg] = path.split("/");
-  if ((SITE.blocked || []).includes(pg)) { location.replace("#/"); return; }                  // switched off in this build
   const query = new URLSearchParams(qstr);
   let node, active = "", label = "";
   if (!pg) { node = P.home(); active = "home"; }
