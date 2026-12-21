@@ -338,11 +338,29 @@
     "Vivienne Medrano"
   ],
   "cast": [
-    "Brandon Rogers",
-    "Richard Steven Horvitz",
-    "Vivian Nixon",
-    "Erica Lindbeck",
-    "Bryce Pinkham",
-    "Brock Baker"
+    {
+      "name": "Brandon Rogers",
+      "role": "Blitzo"
+    },
+    {
+      "name": "Richard Steven Horvitz",
+      "role": "Moxxie"
+    },
+    {
+      "name": "Vivian Nixon",
+      "role": "Millie"
+    },
+    {
+      "name": "Erica Lindbeck",
+      "role": "Loona"
+    },
+    {
+      "name": "Bryce Pinkham",
+      "role": "Stolas (season 3)"
+    },
+    {
+      "name": "Brock Baker",
+      "role": "Stolas (seasons 1 and 2)"
+    }
   ]
 }
